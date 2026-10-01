@@ -7,9 +7,9 @@
   "description": "Personal plugins for Claude Code and Codex",
   "plugins": [
     {
-      "name": "family-comic",
-      "source": "./plugins/family-comic",
-      "description": "Create six-panel family comics"
+      "name": "general-ops",
+      "source": "./plugins/general-ops",
+      "description": "General-purpose everyday skills (family-comic, credit-card-query)"
     },
     {
       "name": "engineering-portfolio-extractor",

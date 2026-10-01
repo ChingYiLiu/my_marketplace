@@ -2,10 +2,10 @@
 
 這個 repository 提供兩個 plugin：
 
-- `family-comic`：根據家庭情境與內附風格參考圖製作六格漫畫。
+- `general-ops`：通用日常 skill 集合，目前包含 `family-comic`（根據家庭情境與內附風格參考圖製作六格漫畫）與 `credit-card-query`（依 Notion「信用卡回饋」資料查詢、比較與更新信用卡回饋）。
 - `engineering-portfolio-extractor`：將經核准的工程概念重新實作為可公開的作品集案例。
 
-兩個工具共用 `plugins/<plugin-name>/skills/` 下的 skill，但各自讀取不同的 marketplace 與 plugin 設定檔。以下範例在其他 repository 啟用 `family-comic`；如需另一個 plugin，將名稱改為 `engineering-portfolio-extractor`。使用 GitHub 來源前，先將本 repository 的變更推送到 GitHub。
+兩個工具共用 `plugins/<plugin-name>/skills/` 下的 skill，但各自讀取不同的 marketplace 與 plugin 設定檔。以下範例在其他 repository 啟用 `general-ops`；如需另一個 plugin，將名稱改為 `engineering-portfolio-extractor`。使用 GitHub 來源前，先將本 repository 的變更推送到 GitHub。
 
 ## Claude Code
 
@@ -22,12 +22,12 @@ Claude Code 讀取本 repository 的 `.claude-plugin/marketplace.json`，並從�
     }
   },
   "enabledPlugins": {
-    "family-comic@my-marketplace": true
+    "general-ops@my-marketplace": true
   }
 }
 ```
 
-Claude Code 在專案受信任後讀取這份設定。也可以在 Claude Code 執行 `/plugin marketplace add ChingYiLiu/my_marketplace`，再執行 `/plugin install family-comic@my-marketplace`。
+Claude Code 在專案受信任後讀取這份設定。也可以在 Claude Code 執行 `/plugin marketplace add ChingYiLiu/my_marketplace`，再執行 `/plugin install general-ops@my-marketplace`。
 
 ## Codex
 
@@ -35,13 +35,13 @@ Codex 讀取本 repository 的 `.agents/plugins/marketplace.json`，並從各 pl
 
 ```sh
 codex plugin marketplace add ChingYiLiu/my_marketplace
-codex plugin add family-comic@my-marketplace
+codex plugin add general-ops@my-marketplace
 ```
 
 接著在**使用 plugin 的 repository** 建立 `.codex/config.toml`：
 
 ```toml
-[plugins."family-comic@my-marketplace"]
+[plugins."general-ops@my-marketplace"]
 enabled = true
 ```
 

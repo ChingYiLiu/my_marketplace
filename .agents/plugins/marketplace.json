@@ -5,10 +5,10 @@
   },
   "plugins": [
     {
-      "name": "family-comic",
+      "name": "general-ops",
       "source": {
         "source": "local",
-        "path": "./plugins/family-comic"
+        "path": "./plugins/general-ops"
       },
       "policy": {
         "installation": "AVAILABLE",

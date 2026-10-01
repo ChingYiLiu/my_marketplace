@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "family-comic",
-  "version": "0.1.0",
-  "description": "Create a cohesive six-panel comic from a family moment using the bundled style reference.",
+  "name": "general-ops",
+  "version": "0.2.0",
+  "description": "General-purpose everyday skills: six-panel family comics and credit card reward lookup.",
   "author": {
     "name": "ChingYiLiu",
     "url": "https://github.com/ChingYiLiu"
@@ -11,8 +11,8 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Family Comic",
-        "shortDescription": "Create six-panel family comics",
+        "displayName": "General Ops",
+        "shortDescription": "General-purpose everyday skills",
         "developerName": "ChingYiLiu",
         "category": "Productivity"
       }

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Credit Card Query"
+  short_description: "Compare and update my credit card rewards from Notion"
