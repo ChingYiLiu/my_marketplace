@@ -1,0 +1,3 @@
+interface:
+  display_name: "GPT Update Plugin"
+  short_description: "同步 ChatGPT 私人外掛與更新 Codex 本機市集"

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "general-ops",
-  "version": "0.2.0",
-  "description": "General-purpose everyday skills: six-panel family comics and credit card reward lookup.",
+  "version": "0.3.0",
+  "description": "General-purpose everyday skills: six-panel family comics, credit card reward lookup, and ChatGPT/Codex plugin updates.",
   "author": {
     "name": "ChingYiLiu",
     "url": "https://github.com/ChingYiLiu"
