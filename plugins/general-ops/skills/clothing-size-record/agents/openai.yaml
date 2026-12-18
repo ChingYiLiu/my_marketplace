@@ -1,0 +1,7 @@
+interface:
+  display_name: "衣物尺寸與實穿紀錄"
+  short_description: "查詢 Notion 購衣紀錄、比對實穿心得、推薦尺寸或更新筆記"
+  default_prompt: "幫我更新衣服尺寸筆記，將商品截圖及實穿心得記錄到 Notion。"
+
+policy:
+  allow_implicit_invocation: true
